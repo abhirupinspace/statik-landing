@@ -2,7 +2,7 @@
 
 import { ExternalLink, Layers, Lock, TrendingUp } from "lucide-react"
 
-export default function U2UPage() {
+export default function CeloPage() {
   const features = [
     {
       icon: Layers,
@@ -26,25 +26,25 @@ export default function U2UPage() {
       <div className="max-w-6xl mx-auto space-y-20 flex flex-col items-center">
         <div className="text-center space-y-8 max-w-3xl">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 backdrop-blur-sm">
-            <span className="text-emerald-400 font-light text-sm tracking-wide">Powered by U2U Network</span>
+            <span className="text-emerald-400 font-light text-sm tracking-wide">Powered by Celo</span>
           </div>
 
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-light text-white leading-tight tracking-tight">
-            Built on U2U Network
+            Built on Celo
           </h2>
 
           <p className="text-lg text-gray-400 font-light leading-relaxed">
-            U2U Network is a high-performance EVM-compatible blockchain designed for DePIN applications.
+            Celo is a mobile-first, EVM-compatible blockchain designed for real-world applications.
             Experience lightning-fast transactions and unparalleled security.
           </p>
 
           <a
-            href="https://u2u.xyz"
+            href="https://celo.org"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full border border-emerald-400/40 bg-emerald-400/10 text-emerald-400 hover:border-emerald-400 hover:bg-emerald-400/20 transition-all duration-300 font-light text-sm tracking-wide backdrop-blur-sm"
           >
-            Visit U2U Network
+            Visit Celo
             <ExternalLink className="w-4 h-4" />
           </a>
         </div>

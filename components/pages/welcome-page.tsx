@@ -9,7 +9,7 @@ export default function WelcomePage() {
       <div className="max-w-4xl mx-auto text-center space-y-16 flex flex-col items-center">
         <div className="inline-flex items-center gap-2 px-4 rounded-full border border-emerald-400/30 bg-emerald-400/10 backdrop-blur-sm">
           <span className="text-emerald-400 font-light text-sm tracking-wide">
-            Powered by U2U Network
+            Powered by Celo
           </span>
         </div>
         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-light text-white leading-[1.15] tracking-tight text-balance max-w-3xl animate-in fade-in slide-in-from-bottom-4 duration-1000">

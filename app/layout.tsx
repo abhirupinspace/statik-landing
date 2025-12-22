@@ -11,7 +11,7 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: "Statik - DePIN Uptime Monitoring on U2U Network",
+  title: "Statik - DePIN Uptime Monitoring on Celo",
   description: "Statik turns boring uptime monitoring into a real DePIN economy. Born from VietBUIDL Hackathon.",
   generator: "v0.app",
 }

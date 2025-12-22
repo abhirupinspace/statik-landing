@@ -7,7 +7,7 @@ export default function AboutPage() {
     {
       icon: Shield,
       title: "Decentralized Monitoring",
-      description: "Built on U2U Network for transparent and secure uptime tracking",
+      description: "Built on Celo for transparent and secure uptime tracking",
     },
     {
       icon: Zap,
