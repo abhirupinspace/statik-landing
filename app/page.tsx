@@ -3,7 +3,6 @@ import { useState } from "react"
 import Header from "@/components/header"
 import WelcomePage from "@/components/pages/welcome-page"
 import AboutPage from "@/components/pages/about-page"
-import SocialPage from "@/components/pages/social-page"
 import CeloPage from "@/components/pages/celo-page"
 
 export default function Home() {
@@ -12,7 +11,6 @@ export default function Home() {
   const pages = [
     { id: "welcome", label: "Welcome", component: WelcomePage },
     { id: "about", label: "About", component: AboutPage },
-    { id: "social", label: "Social", component: SocialPage },
     { id: "celo", label: "Celo", component: CeloPage },
   ]
 

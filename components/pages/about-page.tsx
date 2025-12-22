@@ -1,6 +1,6 @@
 "use client"
 
-import { Shield, Zap, Globe, Award } from "lucide-react"
+import { Shield, Zap, Globe, Award, Users } from "lucide-react"
 
 export default function AboutPage() {
   const features = [
@@ -25,9 +25,9 @@ export default function AboutPage() {
       description: "Earn tokens by validating network uptime and contributing to the ecosystem",
     },
     {
-      icon: Award,
-      title: "VietBUIDL Hackathon Winner",
-      description: "2nd position in DePIN tract",
+      icon: Users,
+      title: "Community Driven",
+      description: "Built by the community, for the community with open governance and participation",
     },
   ]
 
@@ -47,7 +47,7 @@ export default function AboutPage() {
           <div className="lg:col-span-4 lg:row-span-2 rounded-2xl overflow-hidden border border-white/10 bg-white/5 backdrop-blur-sm hover:border-emerald-400/30 transition-all duration-500 shadow-[0_0_30px_rgba(0,0,0,0.5)]">
             <iframe
               className="w-full h-full"
-              src="https://www.youtube.com/embed/O6hWjlO7IFE"
+              src="https://www.loom.com/embed/f3c4f6e25aa14be8875a1862db615413"
               title="Statik Demo Video"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
